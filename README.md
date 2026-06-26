@@ -1,16 +1,19 @@
-## Hi there 👋
+# Marco Amador
+🎓 MPP — Escuela de Gobierno y Transformación Pública | Tecnológico de Monterrey
 
-<!--
-**marcoamadordiaz-oss/marcoamadordiaz-oss** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Analizo problemas de política pública con métodos cuantitativos
+y machine learning, con foco en México.
 
-Here are some ideas to get you started:
+## Áreas de interés
+- Medio ambiente y recursos hídricos
+- Econometría aplicada
+- Optimización y modelos de decisión
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Stack
+Python · R · statsmodels · scikit-learn · PuLP
+
+## Proyectos
+👉 [Portafolio de Políticas Públicas & ML](https://github.com/marcoamadordiaz-oss/Public-Policy)
+
+## Contacto
+📧 marcoamadordiaz@gmail.com
