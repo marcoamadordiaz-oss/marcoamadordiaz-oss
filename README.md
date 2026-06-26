@@ -5,8 +5,9 @@ Analizo problemas de política pública con métodos cuantitativos
 y machine learning, con foco en México.
 
 ## Áreas de interés
-- Medio ambiente y recursos hídricos
-- Econometría aplicada
+- Medio ambiente 
+- Salud pública
+- Métodos cuantitativos / Estadísticos
 - Optimización y modelos de decisión
 
 ## Stack
