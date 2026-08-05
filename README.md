@@ -1,5 +1,5 @@
 # Marco Amador
-🎓 MPP — Escuela de Gobierno y Transformación Pública | Tecnológico de Monterrey
+MPP — Escuela de Gobierno y Transformación Pública | Tecnológico de Monterrey
 
 Analizo problemas de política pública con métodos cuantitativos
 y machine learning, con foco en México.
@@ -14,7 +14,7 @@ y machine learning, con foco en México.
 Python · R · statsmodels · scikit-learn · PuLP
 
 ## Proyectos
-👉 [Portafolio de Políticas Públicas & ML](https://github.com/marcoamadordiaz-oss/Public-Policy)
+[Portafolio de Políticas Públicas & ML](https://github.com/marcoamadordiaz-oss/Public-Policy)
 
 ## Contacto
-📧 marcoamadordiaz@gmail.com
+marcoamadordiaz@gmail.com
