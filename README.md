@@ -15,7 +15,7 @@ Python · R · statsmodels · scikit-learn · PuLP
 
 ## Proyectos
 [Portafolio de Políticas Públicas & ML](https://github.com/marcoamadordiaz-oss/Public-Policy)
-[Pm2.5 y urgencias respiratorias en CDMX] (https://github.com/marcoamadordiaz-oss/pm25-urgencias-cdmx) 
+Pm2.5 y urgencias respiratorias en CDMX (https://github.com/marcoamadordiaz-oss/pm25-urgencias-cdmx) 
 
 ## Contacto
 marcoamadordiaz@gmail.com
